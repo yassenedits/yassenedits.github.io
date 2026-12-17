@@ -31,14 +31,14 @@ a{color:inherit}
 .home .btn:hover{background:transparent;color:#fff}
 .home .btn.ghost,.home .btn.alt{background:transparent;color:#fff;border-color:#fff}
 .home .btn.ghost:hover,.home .btn.alt:hover{background:#fff;color:#000}
-.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:6rem 1.25rem 3rem}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.hero{position:relative;min-height:78svh;display:grid;place-items:center;text-align:center;padding:6rem 1.25rem 3rem}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;z-index:-1}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,#000 5%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.35));z-index:0}
 .name{position:relative;z-index:1}
 .name h1{font-size:clamp(3rem,11vw,8rem);line-height:.95;font-weight:600;letter-spacing:-.03em}
 .name p{margin-top:1rem;font-size:clamp(1rem,2vw,1.25rem)}
 .cta{display:flex;justify-content:center;flex-wrap:wrap;gap:.75rem;margin-top:2rem!important}
-.home .wrap{padding-top:5rem}
+.home .wrap{padding-top:2.5rem}
 .lead{font-size:clamp(1.25rem,2.6vw,2rem);line-height:1.4;max-width:34ch}
 .caps{list-style:none;padding:0;margin-top:3rem;display:grid;gap:1.5rem;grid-template-columns:1fr}
 .caps li{border-top:1px solid rgba(255,255,255,.3);padding-top:1rem;color:#bbb}
@@ -62,7 +62,7 @@ a{color:inherit}
 /* GAMING */
 .gaming{background:#07070a;color:#eaeaf0;font-family:"Barlow Condensed",Impact,sans-serif;--n:#39ff14;background-image:linear-gradient(rgba(57,255,20,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(57,255,20,.05) 1px,transparent 1px);background-size:40px 40px}
 .gaming::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);z-index:9}
-.gaming .bar{background:rgba(7,7,10,.85);border-color:#222;text-transform:uppercase;font-weight:600;letter-spacing:.06em}
+.gaming .bar{background:rgba(7,7,10,.85);border-color:#222;font-family:Inter,system-ui,sans-serif}
 .gaming .bar a:hover{color:var(--n)}
 .gaming .btn{background:var(--n);color:#000;border-color:var(--n);text-transform:uppercase;font-weight:800;letter-spacing:.06em;font-family:inherit}
 .gaming .btn:hover{background:#000;color:var(--n)}
@@ -90,6 +90,7 @@ a{color:inherit}
 
 @media(min-width:768px){
 .bar{padding:1rem 2.5rem}.wrap,.contact{padding-left:2.5rem;padding-right:2.5rem}
+.home .wrap{padding-top:5rem}.hero{min-height:86svh}
 .caps{grid-template-columns:repeat(2,1fr)}
 .gaming .grid{grid-template-columns:repeat(2,1fr)}
 .process{grid-template-columns:repeat(4,1fr);gap:1.5rem}
