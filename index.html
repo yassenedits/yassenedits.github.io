@@ -482,6 +482,15 @@ h1,h2,h3,.big{color:#ECECF1}
 .csx{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;cursor:pointer;z-index:2}
 .csx:hover{background:rgba(255,255,255,.2)}
 @media(max-width:900px){.cswrap{grid-template-columns:1fr;gap:18px;overflow:auto;padding:18px}.csmedia{max-width:240px;margin:0 auto}.csrow{grid-template-columns:1fr;gap:6px}}
+
+/* --- numerals in Instrument Serif italic, filled (approved Dec 28) --- */
+.rvc,.cn{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#fff;-webkit-text-stroke:0;letter-spacing:-.008em;line-height:.95;direction:ltr;unicode-bidi:isolate}
+.rvc{font-size:clamp(56px,6.9vw,104px)}
+.cn{font-size:clamp(48px,5.8vw,88px)}
+.gnum b,#gbd b{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-.008em}
+.rn{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;font-size:21px;letter-spacing:0}
+/* .wfn (tile indices) kept in Sora 800: serif hairlines lose contrast over busy thumbnails at 22px */
+.rvc .sep,.cn .sep{display:inline-block;width:1px;height:.82em;background:currentColor;transform:rotate(26deg);vertical-align:-.06em;margin:0 .13em;opacity:.6;font-style:normal}
 </style></head><body class="lock"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="liq" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".011 .028" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="2.2" result="b"/><feDisplacementMap in="SourceGraphic" in2="b" scale="20" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <div id="cut"><video id="ivh" class="ivh" poster="intro-poster-h-7f059374.png" data-src="yassen-intro-horizontal-b5d69197.mp4" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video><video id="ivv" class="ivv" poster="intro-poster-v-a9378e30.png" data-src="yassen-intro-vertical-a12f3085.mp4" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video><button type="button" id="sk">Skip</button></div>
 <div id="spot"></div><div id="cur" style="display:none"><span data-t=""></span></div><div id="tl"><i></i></div>
@@ -519,7 +528,7 @@ h1,h2,h3,.big{color:#ECECF1}
 <div class="svc"><h2 class="big" data-ar="ابدأ المحادثة.">Start the chat.</h2><a class="gm open cta" href="#brief"><b data-ar="ابدأ مشروعك">Start a project</b></a></div>
 </div></section>
 <section id="reviews" style="height:440vh"><div class="rvs" data-b="0"><span class="abl" data-ar="آراء العملاء">Reviews</span><a class="skip" href="#contact" data-ar="تخطي ↓">Skip ↓</a>
-<div class="rvt"><h2 class="big" data-ar="رسايل حقيقية. من عملاء حقيقيين.">Real messages. Real clients.</h2><span class="rvc" id="rvc">00 / 06</span></div>
+<div class="rvt"><h2 class="big" data-ar="رسايل حقيقية. من عملاء حقيقيين.">Real messages. Real clients.</h2><span class="rvc" id="rvc">00 <i class="sep"></i> 06</span></div>
 <div class="p3 lk" id="lk"><div class="ph2"><i class="sbt"></i><i class="sbt l1"></i><i class="sbt l2"></i><div class="lkw"><div class="lkt"><b id="lkh">9:41</b><span id="lkd"></span></div><div class="lkn" id="lkn"></div><div class="lkb"><i><svg viewBox="0 0 24 24"><path d="M8 3h8v3l-2 3v12h-4V9L8 6z"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></i></div></div></div></div>
 <div class="rve"><h2 class="big" data-ar="...ورسالتك الجاية.">...and yours is next.</h2><a class="gm open cta" href="#brief"><b data-ar="ابدأ مشروعك">Start a project</b></a></div>
 </div></section>
@@ -637,7 +646,7 @@ const WF=$$(".wf");let KF=[],bi=-1,curAct=-1,tk="",ps="idle",wlast=0;
 function kfs(){const W=wst.clientWidth,H=wst.clientHeight,m=W<800,ws=Math.min(W*.88/1044,H*.8/1032),fs=m?Math.min(H*.58/wFH,W*.62/wFW):Math.min(H*.7/wFH,W*.8/wFW);KF=[{x:0,y:0,s:ws}].concat(WP.map(q=>({x:q[0],y:q[1],s:fs})),[{x:0,y:0,s:ws}])}
 kfs();addEventListener("resize",kfs);
 function info(){const a=R.lang==="ar";if(bi<1||bi>13)return;const j=bi-1,A=ACTS[curAct],v=V[j];$("#an").textContent=(a?"الفصل ":"Act ")+String(curAct+1).padStart(2,"0");const k2=curAct+R.lang;if(k2!==tk){tk=k2;$("#at").innerHTML=A.t[a?1:0].split(" ").map((w,i)=>`<span style="--i:${i}">${w}</span>`).join("")}
-$("#as").textContent=A.s[a?1:0];$("#wname").textContent=a?"ريل "+CA[v[1]]+" "+KC2[j]:v[1]+" reel "+KC2[j];$("#cn").textContent=String(j-AST[curAct]+1).padStart(2,"0")+" / "+String(ACNT[curAct]).padStart(2,"0");$("#ghost").textContent=a?CA[v[1]]:v[1]}
+$("#as").textContent=A.s[a?1:0];$("#wname").textContent=a?"ريل "+CA[v[1]]+" "+KC2[j]:v[1]+" reel "+KC2[j];$("#cn").innerHTML=String(j-AST[curAct]+1).padStart(2,"0")+' <i class="sep"></i> '+String(ACNT[curAct]).padStart(2,"0");$("#ghost").textContent=a?CA[v[1]]:v[1]}
 function stopW(){const f=wall.querySelector("iframe");if(f)f.remove();WF.forEach(w=>w.classList.remove("pl"));ps="idle"}
 function setBeat(k){bi=k;if(k>=1&&k<=13){const ai=AOF[k-1],nw=ai!==curAct;curAct=ai;wst.style.setProperty("--ac",ACTS[ai].c);if(nw){wact.classList.remove("go");tk="";void wact.offsetWidth;wact.classList.add("go")}}else wst.style.setProperty("--ac",k===0?"#6E91FF":"#8aa0ff");stopW();wst.dataset.k=k===0?"s":k===14?"e":"w";info()}
 function playW(j){stopW();const w=WF[j],id=V[j][0],f=document.createElement("iframe");f.src=`https://www.youtube.com/embed/${id}?autoplay=1&controls=0&loop=1&playlist=${id}&playsinline=1&rel=0&enablejsapi=1&iv_load_policy=3&fs=0&disablekb=1`;f.allow="autoplay;encrypted-media";f.title="Work "+(j+1);w.querySelector(".wfi").appendChild(f);setTimeout(()=>f.classList.add("on"),1100);w.classList.add("pl");ps="playing"}
@@ -667,7 +676,7 @@ let rb=-1;
 LKN.innerHTML=RVD.map(r=>`<div class="nt"><i class="ni"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg></i><div><b></b><p dir="auto">${r[2]}</p><small class="tr">${r[3]}</small></div><em></em></div>`).join("");
 const NT=$$(".nt");
 function rvTexts(){const a=R.lang==="ar",d=new Date();$("#lkh").textContent=d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});$("#lkd").textContent=d.toLocaleDateString(a?"ar-EG":"en-US",{weekday:"long",day:"numeric",month:"long"});NT.forEach((n,i)=>n.querySelector("b").textContent="WhatsApp · "+RVD[i][a?1:0])}
-function rvLayout(b){const L=Math.min(b-1,5);NT.forEach((n,i)=>{const d=L-i;let y=-70,sc=.9,o=0;if(b>=1&&d>=0){if(b===7){y=d*14;sc=1-.04*d;o=d>4?0:1-.15*d}else{y=d*(LK.offsetWidth*.34);sc=1-.03*d;o=d>2?0:1-.3*d}}n.style.setProperty("--y",y+"px");n.style.setProperty("--sc",sc.toFixed(3));n.style.setProperty("--o",o.toFixed(2));n.style.zIndex=10-Math.max(d,0);n.querySelector("em").textContent=(d===0&&b>=1&&b<=6)?(R.lang==="ar"?"الآن":"now"):""});$("#rvc").textContent=String(Math.max(L+1,0)).padStart(2,"0")+" / 06"}
+function rvLayout(b){const L=Math.min(b-1,5);NT.forEach((n,i)=>{const d=L-i;let y=-70,sc=.9,o=0;if(b>=1&&d>=0){if(b===7){y=d*14;sc=1-.04*d;o=d>4?0:1-.15*d}else{y=d*(LK.offsetWidth*.34);sc=1-.03*d;o=d>2?0:1-.3*d}}n.style.setProperty("--y",y+"px");n.style.setProperty("--sc",sc.toFixed(3));n.style.setProperty("--o",o.toFixed(2));n.style.zIndex=10-Math.max(d,0);n.querySelector("em").textContent=(d===0&&b>=1&&b<=6)?(R.lang==="ar"?"الآن":"now"):""});$("#rvc").innerHTML=String(Math.max(L+1,0)).padStart(2,"0")+' <i class="sep"></i> 06'}
 function rvRefresh(){if(!rvReady)return;rvTexts();rvLayout(Math.max(rb,0))}
 rvTexts();rvLayout(0);rvReady=true;
 const P3=$$(".p3");P3.forEach(e=>{let h="";for(let i=1;i<=9;i++)h+=`<i class="phk" style="--zi:${i}"></i>`;e.insertAdjacentHTML("afterbegin",h)});
