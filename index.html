@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Yassen | Freelance Video Editor</title><meta name="description" content="Freelance video editor in Alexandria. Reels, ads and long-form video that people watch to the end.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Readex+Pro:wght@300;400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--v:#B98CFF;--b:#6E91FF;--i:#BECDFF;--s:rgba(255,255,255,.66);--l:rgba(255,255,255,.14);--e:cubic-bezier(.16,1,.3,1);--x:50vw;--y:50vh;--nx:0;--ny:0}
@@ -439,14 +439,57 @@ h1,h2,h3,.big{color:#ECECF1}
   .bv .bplay{width:36px;height:36px;margin:-18px 0 0 -18px}
   .bv .bplay::after{margin:-5px 0 0 -3px;border-width:5px;border-left-width:8px}
 }
+
+/* ===== preview: hero name contrast, proof line, case study ===== */
+#hero .ht{padding-inline:7vw 5vw}
+#hero .ht h1{font-size:clamp(48px,7.3vw,150px)}
+#hero #fan{transform:translate(6%,2%)}
+@media(min-width:801px){#hero .fc{height:min(42vh,384px)}}
+#hero .eb{position:relative;font:600 12px/1 Sora,'Readex Pro',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.52);margin:0 0 26px;display:flex;align-items:center;gap:12px}
+#hero .eb::before{content:"";width:30px;height:1px;background:rgba(255,255,255,.42);flex:none}
+[dir=rtl] #hero .eb{letter-spacing:0;font-size:13px}
+.ht h1 .srf{text-transform:none;font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-.012em;padding-inline-start:.02em}
+.hbl{max-width:560px}
+.hb .hbl p{max-width:560px}
+.hb .hlead{color:#e6e6ef;font-size:17px;line-height:1.5}
+.hpf{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font:600 11px/1 Sora,'Readex Pro',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.46)}
+.hpf span{display:inline-flex;align-items:center;gap:12px;white-space:nowrap}
+.hpf span+span::before{content:"";width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.34);display:block}
+[dir=rtl] .hpf{letter-spacing:0;font-size:12px}
+/* case study */
+.csb{position:absolute;left:12px;bottom:12px;z-index:4;font:700 10px/1 Sora,'Readex Pro',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:99px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#fff;transform:scale(var(--inv,1));transform-origin:0 100%;white-space:nowrap;pointer-events:none;backdrop-filter:blur(6px);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+#cs{position:fixed;inset:0;z-index:190;display:grid;place-items:center;padding:24px;background:rgba(5,6,11,.8);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);opacity:0;pointer-events:none;transition:opacity .55s var(--e)}
+#cs.on{opacity:1;pointer-events:auto}
+.cswrap{width:min(1000px,92vw);max-height:88vh;display:grid;grid-template-columns:300px 1fr;gap:clamp(24px,3.4vw,46px);align-items:center;padding:24px;border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.085),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.15);box-shadow:0 60px 150px rgba(0,0,0,.72),inset 0 1px 0 rgba(255,255,255,.16);transform:translateY(22px) scale(.986);transition:transform .7s var(--e)}
+#cs.on .cswrap{transform:none}
+.csmedia{position:relative;width:100%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#0b0d14;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.csmedia img{width:100%;height:100%;object-fit:cover;opacity:.94}
+.csplay{position:absolute;inset:0;display:grid;place-items:center;border:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45));cursor:pointer}
+.cspg{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.cspg::after{content:"";width:0;height:0;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #0a0b10;margin-left:4px}
+.csmedia iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.csmeta{position:absolute;left:0;right:0;bottom:0;padding:9px 12px;font:600 10.5px/1 Sora,'Readex Pro',sans-serif;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.72);background:linear-gradient(0deg,rgba(0,0,0,.72),transparent);pointer-events:none}
+.cscopy{min-width:0}
+.cskick{display:inline-flex;align-items:center;gap:9px;font:700 10.5px/1 Sora,'Readex Pro',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#BECDFF}
+.cskick i{width:6px;height:6px;border-radius:50%;background:#8FE3D0;box-shadow:0 0 12px #8FE3D0}
+.cscopy h3{font:700 clamp(26px,2.9vw,40px)/1.04 Sora,'Readex Pro',sans-serif;letter-spacing:-.03em;margin:14px 0 8px;color:#fff}
+.cssub{color:rgba(255,255,255,.5);font-size:13px;letter-spacing:.02em;margin-bottom:22px}
+.csrow{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:13px 0;border-top:1px solid rgba(255,255,255,.1)}
+.csrow b{font:700 10.5px/1.5 Sora,'Readex Pro',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);padding-top:2px}
+.csrow p{font-size:14px;line-height:1.55;color:#dcdce6}
+.cstools{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.cstools span{font:600 11px/1 Sora,'Readex Pro',sans-serif;padding:7px 11px;border-radius:99px;border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.62)}
+.csx{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;cursor:pointer;z-index:2}
+.csx:hover{background:rgba(255,255,255,.2)}
+@media(max-width:900px){.cswrap{grid-template-columns:1fr;gap:18px;overflow:auto;padding:18px}.csmedia{max-width:240px;margin:0 auto}.csrow{grid-template-columns:1fr;gap:6px}}
 </style></head><body class="lock"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="liq" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".011 .028" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="2.2" result="b"/><feDisplacementMap in="SourceGraphic" in2="b" scale="20" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <div id="cut"><video id="ivh" class="ivh" poster="intro-poster-h-7f059374.png" data-src="yassen-intro-horizontal-b5d69197.mp4" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video><video id="ivv" class="ivv" poster="intro-poster-v-a9378e30.png" data-src="yassen-intro-vertical-a12f3085.mp4" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video><button type="button" id="sk">Skip</button></div>
 <div id="spot"></div><div id="cur" style="display:none"><span data-t=""></span></div><div id="tl"><i></i></div>
 <nav><div class="nl"><a class="gm" href="#work" style="--f:#B98CFF;--t:#E09CFF"><i class="gi"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M10 9l5 3-5 3z"/></svg></i><b data-ar="أعمالي">Work</b></a><a class="gm" href="#about" style="--f:#6E91FF;--t:#B98CFF"><i class="gi"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/></svg></i><b data-ar="نبذة">About</b></a><a class="gm" href="#services" style="--f:#BECDFF;--t:#B98CFF"><i class="gi"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8 8.5L20 18M8 15.5L20 6"/></svg></i><b data-ar="خدماتي">Services</b></a><a class="gm" href="#reviews" style="--f:#8FE3D0;--t:#6E91FF"><i class="gi"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg></i><b data-ar="آراء العملاء">Reviews</b></a></div><div class="lgw"><button id="lg" class="gm" type="button" aria-label="Language" style="--f:#6E91FF;--t:#8FE3D0"><i class="gi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></svg></i><b>EN · عربي</b></button><div class="lgm"><button type="button" data-l="en" class="on">English</button><button type="button" data-l="ar">العربية</button></div></div><a class="gm open cta" href="#brief"><b data-ar="ابدأ مشروعك">Start a project</b></a></nav>
 <a class="pf" href="#hero" aria-label="Back to top"><i class="pg2"></i><img data-p alt="Yassen"></a>
-<header id="hero"><div class="ht"><h1 class="hv" style="--d:0"><span class="l1" data-ar="مونتاج">Video</span><span class="l2" data-ar="فيديو">Editor</span></h1></div><div id="fan"></div>
+<header id="hero"><div class="ht"><p class="eb hv" style="--d:0" data-ar="مونتير فيديو فريلانس · الإسكندرية">Freelance video editor · Alexandria</p><h1 class="hv" style="--d:0"><span class="l1" data-ar="ياسين">Yassen</span><span class="l2 srf" data-ar="حسين">Hossen</span></h1></div><div id="fan"></div>
 <span class="pl" data-d="1" style="top:23%;inset-inline-start:11%" data-ar="ريلز">Reels</span><span class="pl" data-d="2" style="top:29%;inset-inline-end:10%;animation-delay:.9s" data-ar="إعلانات">Ads</span><span class="pl" data-d="1.5" style="bottom:28%;inset-inline-start:19%;animation-delay:1.8s" data-ar="موشن">Motion</span><span class="pl" data-d="2.5" style="bottom:23%;inset-inline-end:17%;animation-delay:2.7s" data-ar="تصحيح ألوان">Color grading</span>
-<div class="hb hv" style="--d:.5"><p data-ar="أنا ياسين، مونتير فريلانس في الإسكندرية. بقطّع ريلز وإعلانات وفيديوهات الناس بتتفرج عليها لحد آخرها.">I'm Yassen, a freelance editor in Alexandria. I cut reels, ads, and long-form video that people watch to the end.</p><a class="bt pri" data-mag href="#work" data-ar="شاهد أعمالي ↓">See my work ↓</a></div></header>
+<div class="hb hv" style="--d:.5"><div class="hbl"><p class="hlead" data-ar="بقطّع ريلز وإعلانات وفيديوهات طويلة للعيادات والصيدليات وصنّاع المحتوى. الحاجة اللي الناس بتتفرج عليها لآخرها.">I edit reels, ads and long-form video for dental clinics, pharmacies and creators. The kind people watch to the end.</p><p class="hpf" data-ar="سنتين+ مونتاج · 13 ريل · 6 آراء عملاء"><span>2+ years editing</span><span>13 reels</span><span>6 client reviews</span></p></div><a class="bt pri" data-mag href="#work" data-ar="شاهد أعمالي ↓">See my work ↓</a></div></header>
 <div class="mq" hidden dir="ltr" aria-hidden="true"><div id="m1"></div></div>
 <section id="fields"><div class="fg"><div class="ft"><h2 class="sh rv" data-ar="مجالات اشتغلت فيها">Fields I work in</h2><p class="hn rv" data-ar="مرّر الماوس على الكروت وشوفها بتلف وتتفتح.">Hover the cards and watch them spin open.</p></div><div class="fl rv"><div class="fk" style="--c:#6E91FF;--k:0"><div class="fi"><span class="rn">01</span><div><b data-ar="محتوى">Content</b><p data-ar="ريلز بتمسك الانتباه من أول ثانية.">Reels that hold attention from the first second.</p></div></div></div><div class="fk" style="--c:#B98CFF;--k:1"><div class="fi"><span class="rn">02</span><div><b data-ar="موشن">Motion</b><p data-ar="عناوين وانتقالات وحركة تدّي الفيديو روح.">Titles, transitions, and motion that give a video its pulse.</p></div></div></div><div class="fk" style="--c:#8FE3D0;--k:2"><div class="fi"><span class="rn">03</span><div><b data-ar="طبي">Medical</b><p data-ar="فيديوهات واضحة وموثوقة للعيادات والدكاترة.">Clear, trusted videos for clinics and doctors.</p></div></div></div><div class="fk" style="--c:#E09CFF;--k:3"><div class="fi"><span class="rn">04</span><div><b data-ar="ذكاء اصطناعي">AI</b><p data-ar="مشاهد بالذكاء الاصطناعي متقطعة في حكاية حقيقية.">AI-generated visuals cut into a real story.</p></div></div></div><div class="fk" style="--c:#FFB38A;--k:4"><div class="fi"><span class="rn">05</span><div><b data-ar="مطاعم">Restaurants</b><p data-ar="لقطات أكل تخلي الناس تجوع.">Food shots that make people hungry.</p></div></div></div><div class="fcap" id="fcap"></div></div></div></section>
 <section id="work" style="height:900vh"><div class="stg"><div class="ghost" id="ghost" aria-hidden="true"></div><div id="wall"></div>
@@ -487,6 +530,19 @@ h1,h2,h3,.big{color:#ECECF1}
 <div class="nv"><button type="button" class="bt" id="bk" data-ar="رجوع">Back</button><button type="button" class="bt pri" id="nx" data-ar="التالي">Next</button><a class="bt pri" id="sn" target="_blank" rel="noopener" style="display:none" data-ar="ابعت على واتساب">Send on WhatsApp</a></div></form>
 <div class="dc"><a class="bt" data-mag target="_blank" rel="noopener" href="https://wa.me/201206062419" data-ar="واتساب">WhatsApp</a><a class="bt" data-mag href="tel:+201206062419" data-ar="اتصل">Call</a><a class="bt" data-mag href="mailto:yassenhossen776@gmail.com">Email</a><a class="bt" data-mag target="_blank" rel="noopener" href="https://instagram.com/yacenve">Instagram</a></div></section>
 <footer>© Yassen, Alexandria, Egypt</footer>
+<div id="cs" aria-hidden="true">
+<button class="csx" type="button" aria-label="Close case study">&times;</button>
+<div class="cswrap">
+<div class="csmedia"><button class="csplay" type="button" aria-label="Play the reel"><img src="https://i.ytimg.com/vi/S13MHl7_V7M/oar2.jpg" alt="Dental clinic reel"><i class="cspg"></i></button><span class="csmeta" data-ar="عيادة أسنان · 9:16">Dental clinic · 9:16</span></div>
+<div class="cscopy">
+<span class="cskick"><i></i><b data-ar="حالة عمل · طبي">Case study · Medical</b></span>
+<h3 data-ar="فكرة واحدة، قطع واحد.">One idea, one cut.</h3>
+<p class="cssub" data-ar="عيادة أسنان · ريل عمودي · 9:16">Dental clinic · vertical reel · 9:16</p>
+<div class="csrow"><b data-ar="البريف">The brief</b><p data-ar="دكتور بيتكلم للكاميرا، وعيادة عايزة الريل يوصل من غير صوت.">A dentist talking to camera, and a clinic that needed the reel to land on mute.</p></div>
+<div class="csrow"><b data-ar="اللي عملته">What I did</b><p data-ar="قصّيت الكلام لفكرة واحدة، كابشن عربي محروق يتقرأ من غير صوت، بادج العيادة في الكورنر، توضيح سن بالـ AI بالظبط عند النقطة المهمة، وكلر بارد يبان نضيف على الموبايل.">Cut the take to one idea, burned Arabic captions that read without sound, the clinic's badge in the corner, an AI-built tooth cutaway right where the point lands, and a cool grade so it holds up on a phone.</p></div>
+<div class="csrow"><b data-ar="ليه بينجح">Why it works</b><p data-ar="الصورة بتشرح، والكابشن بيتكلم، واسم العيادة مش بيسيب الفريم.">The visual explains, the caption talks, and the clinic's name never leaves the frame.</p></div>
+<div class="cstools"><span>CapCut</span><span>DaVinci Resolve</span></div>
+</div></div></div>
 <div id="md"><button type="button" aria-label="Close">&times;</button><div></div></div>
 <script>
 
@@ -508,12 +564,13 @@ V=[["i3WgDicqPhc","Content"],["iQ7rHMsvlFc","Content"],["d_hFMCzkCgU","Content"]
 CA={Content:"محتوى",Motion:"موشن",Medical:"طبي",AI:"ذكاء اصطناعي"},
 im=(i,l)=>`<img src="https://i.ytimg.com/vi/${V[i][0]}/maxresdefault.jpg" alt="" decoding="async" ${l?'loading="lazy"':""} onload="this.style.opacity=1" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${V[i][0]}/hqdefault.jpg'">`,
 fine=matchMedia("(hover:hover) and (pointer:fine)").matches,R=document.documentElement;
+const CSI=6;
 $$("[data-p]").forEach(e=>e.src=P);
 const FI=[[6,-2],[1,-1],[0,0],[4,1],[10,2]],cl=(x,a,b)=>Math.max(a,Math.min(b,x)),CC={Content:["#1b2a6b","#6e91ff"],Motion:["#3b1f6e","#b98cff"],Medical:["#0f4d5a","#8fe3d0"],AI:["#26264f","#be8cff"]};
 $("#fan").innerHTML=FI.map(([v,k])=>`<a class="fc" data-cur="Play" data-i="${v}" data-k="${k}" style="z-index:${5-Math.abs(k)}">${im(v)}<i data-ar="${CA[V[v][1]]}">${V[v][1]}</i></a>`).join("");
 $("#m1").innerHTML=("<span>Content</span><span>✦</span><span>Motion</span><span>✦</span><span>Medical</span><span>✦</span><span>AI</span><span>✦</span><span>Restaurants</span><span>✦</span>").repeat(5);
 const ABS=$(".abs"),abw=$("#about"),GX=$("#gtx"),GCH=$("#gchip"),GWh=$("#gw"),GWs=$$(".wh"),GNm=$("#gnum"),GEn=$("#gend"),GBd=$("#gbd"),GL=$("#gpl");
-const GT=[["It starts in the dark.","كل حاجة بتبدأ في الضلمة."],["Yassen. A freelance video editor.","ياسين. مونتير فيديو فريلانس."],["Based in Alexandria, Egypt.","من الإسكندرية، مصر."],["2+ years. 5 niches.","سنتين+. 5 مجالات."],["Then I give it a look.","وبعدين بدّيه شكل."],["I light it. I cut it. I color it. Let's make yours.","بنوّره. بقطّعه. بلوّنه. تعالى نعمل بتاعك."]],GC=[["",""],["Key","Key"],["Fill","Fill"],["Rim","Rim"],["Grading","الكلر"],["Graded","بعد الكلر"]],WT3=[[-30,22],[18,-30],[30,10]];
+const GT=[["It starts in the dark.","كل حاجة بتبدأ في الضلمة."],["Yassen. A freelance video editor.","ياسين. مونتير فيديو فريلانس."],["Based in Alexandria, Egypt.","من الإسكندرية، مصر."],["Two years cutting for clinics, pharmacies and creators.","سنتين مونتاج لعيادات وصيدليات وصنّاع محتوى."],["Then I give it a look.","وبعدين بدّيه شكل."],["I light it. I cut it. I color it. Let's make yours.","بنوّره. بقطّعه. بلوّنه. تعالى نعمل بتاعك."]],GC=[["",""],["Key","Key"],["Fill","Fill"],["Rim","Rim"],["Grading","الكلر"],["Graded","بعد الكلر"]],WT3=[[-30,22],[18,-30],[30,10]];
 let gb=-1,gTx="",gC1=0,gC2=0;
 function gUpd(f){const a=R.lang==="ar",i=Math.max(gb,0);if(f||gTx!==i+R.lang){gTx=i+R.lang;GX.innerHTML=GT[i][a?1:0].split(" ").map((w,k)=>`<span style="--i:${k}">${w}</span>`).join(" ");GX.classList.remove("go");void GX.offsetWidth;GX.classList.add("go")}GCH.textContent=GC[i][a?1:0];GCH.style.opacity=GC[i][0]?1:0}
 function lit(){gUpd(true);typeof svRefresh==="function"&&svRefresh();typeof rvRefresh==="function"&&rvRefresh()}lit();
@@ -524,6 +581,15 @@ let done=0;const go=()=>{if(done)return;done=1;$("#cut").classList.add("go");doc
 $("#sk").onclick=go;setTimeout(go,9000);
 /* opening: intro video, then the page */
 (function(){var wide=matchMedia("(min-width:801px)").matches,el=wide?$("#ivh"):$("#ivv"),ot=wide?$("#ivv"):$("#ivh");if(ot&&ot.parentNode)ot.parentNode.removeChild(ot);if(!el){setTimeout(go,400);return;}el.muted=true;el.setAttribute("src",el.getAttribute("data-src"));var p=el.play&&el.play();if(p&&p.catch)p.catch(function(){});setTimeout(go,4780);})();
+
+/* case study */
+const CS=$("#cs"),CSM=$(".csmedia");
+function openCS(){if(!CS.classList.contains("on")){CS.classList.add("on");CS.setAttribute("aria-hidden","false")}}
+function closeCS(){if(!CS.classList.contains("on"))return;CS.classList.remove("on");CS.setAttribute("aria-hidden","true")}
+function csPlay(){if(CSM.querySelector("iframe"))return;const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+V[CSI][0]+"?autoplay=1&rel=0&playsinline=1";f.allow="autoplay;encrypted-media;fullscreen";f.allowFullscreen=true;f.title="Case study reel";CSM.appendChild(f)}
+CS.addEventListener("click",e=>{if(e.target.closest(".csplay")){csPlay();return}if(e.target===CS||e.target.closest(".csx"))closeCS()});
+addEventListener("keydown",e=>{if(e.key==="Escape")closeCS()});
+
 /* modal */
 const md=$("#md");document.addEventListener("click",e=>{const a=e.target.closest("[data-i]");if(a){e.preventDefault();md.querySelector("div").innerHTML=`<iframe src="https://www.youtube.com/embed/${V[a.dataset.i][0]}?autoplay=1&rel=0&playsinline=1" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>`;md.classList.add("on")}else if(e.target.closest("#md")&&(e.target===md||e.target.closest("button"))){md.classList.remove("on");md.querySelector("div").innerHTML=""}});
 addEventListener("keydown",e=>{if(e.key==="Escape")md.querySelector("button").click()});
@@ -533,7 +599,7 @@ const cur=$("#cur"),pv=$("#pv"),mxs=()=>document.documentElement.scrollHeight-in
 addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY});
 document.addEventListener("pointerover",e=>{const t=e.target.closest("[data-cur],a,button,.opt");cur.className=t?(t.dataset.cur?"on":"h"):"";cur.firstChild.dataset.t=t&&t.dataset.cur||"";const r=fine&&e.target.closest(".row");if(r){const i=+r.dataset.i;if(i!==hov){pv.innerHTML=im(i);pv.style.setProperty("--c1",CC[V[i][1]][0]);pv.style.setProperty("--c2",CC[V[i][1]][1])}hov=i}else hov=-1});
 $$("[data-mag]").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.4}px)`});b.addEventListener("pointerleave",()=>b.style.transform="")});
-if(fine){addEventListener("wheel",e=>{if(e.ctrlKey||$("#md").classList.contains("on")||document.body.classList.contains("lock"))return;e.preventDefault();tgt=cl(tgt+e.deltaY*(e.deltaMode?32:1),0,mxs())},{passive:false});addEventListener("scroll",()=>{if(Math.abs(scrollY-cs)>3)tgt=cs=scrollY})}
+if(fine){addEventListener("wheel",e=>{if(e.ctrlKey||$("#md").classList.contains("on")||$("#cs").classList.contains("on")||document.body.classList.contains("lock"))return;e.preventDefault();tgt=cl(tgt+e.deltaY*(e.deltaMode?32:1),0,mxs())},{passive:false});addEventListener("scroll",()=>{if(Math.abs(scrollY-cs)>3)tgt=cs=scrollY})}
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.getAttribute("href")==="#")return;const q=$(a.getAttribute("href"));if(!q)return;e.preventDefault();const y=cl(q.getBoundingClientRect().top+scrollY,0,mxs());fine?(tgt=y):scrollTo({top:y,behavior:"smooth"})});
 const cnt=n=>{const T=+n.dataset.n,t0=performance.now();(function s(t){const p=Math.min((t-t0)/1400,1);n.textContent=Math.round(T*(1-Math.pow(1-p,4)))+(n.dataset.s||"");if(p<1)requestAnimationFrame(s)})(t0)};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);e.target.querySelectorAll("[data-n]").forEach(cnt)}),{threshold:.2});$$(".rv").forEach(e=>io.observe(e));
@@ -565,7 +631,7 @@ const AOF=V.map(v=>ACTS.findIndex(a=>a.k===v[1])),AST=ACTS.map(a=>V.findIndex(v=
 tlb.innerHTML=V.map((v,j)=>`<button type="button" data-j="${j}" aria-label="Work ${j+1}" style="--c:${ACTS[AOF[j]].c};${j&&j===AST[AOF[j]]?"margin-left:10px":""}"></button>`).join("");
 const TB=$$("#tlb button"),wFW=180,wFH=320,wGX=36,wGY=36,ROWS=[[0,1,2,3,4],[5,6,7,8],[9,10,11,12]],WP=[];
 ROWS.forEach((row,ri)=>{const n=row.length,w=n*wFW+(n-1)*wGX;row.forEach((j,i)=>{WP[j]=[-w/2+wFW/2+i*(wFW+wGX),(ri-1)*(wFH+wGY)]})});
-wall.innerHTML=V.map((v,j)=>`<div class="wf" data-j="${j}" style="--c:${ACTS[AOF[j]].c};left:${WP[j][0]}px;top:${WP[j][1]}px"><div class="wfi"><b class="fb">${v[1]} ${KC2[j]}</b>${im(j)}<i class="vm t"></i><i class="vm b"></i></div><b class="wfn">${String(j+1).padStart(2,"0")}</b><button class="gm wpb" type="button" aria-label="Play" style="--f:#6E91FF;--t:#B98CFF"><i class="gi"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i><b data-ar="تشغيل">Play</b></button></div>`).join("");
+wall.innerHTML=V.map((v,j)=>`<div class="wf" data-j="${j}" style="--c:${ACTS[AOF[j]].c};left:${WP[j][0]}px;top:${WP[j][1]}px"><div class="wfi"><b class="fb">${v[1]} ${KC2[j]}</b>${im(j)}<i class="vm t"></i><i class="vm b"></i></div>${j===CSI?'<b class="csb">Case study</b>':''}<b class="wfn">${String(j+1).padStart(2,"0")}</b><button class="gm wpb" type="button" aria-label="Play" style="--f:#6E91FF;--t:#B98CFF"><i class="gi"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i><b data-ar="تشغيل">Play</b></button></div>`).join("");
 const WF=$$(".wf");let KF=[],bi=-1,curAct=-1,tk="",ps="idle",wlast=0;
 function kfs(){const W=wst.clientWidth,H=wst.clientHeight,m=W<800,ws=Math.min(W*.88/1044,H*.8/1032),fs=m?Math.min(H*.58/wFH,W*.62/wFW):Math.min(H*.7/wFH,W*.8/wFW);KF=[{x:0,y:0,s:ws}].concat(WP.map(q=>({x:q[0],y:q[1],s:fs})),[{x:0,y:0,s:ws}])}
 kfs();addEventListener("resize",kfs);
@@ -575,7 +641,7 @@ function stopW(){const f=wall.querySelector("iframe");if(f)f.remove();WF.forEach
 function setBeat(k){bi=k;if(k>=1&&k<=13){const ai=AOF[k-1],nw=ai!==curAct;curAct=ai;wst.style.setProperty("--ac",ACTS[ai].c);if(nw){wact.classList.remove("go");tk="";void wact.offsetWidth;wact.classList.add("go")}}else wst.style.setProperty("--ac",k===0?"#6E91FF":"#8aa0ff");stopW();wst.dataset.k=k===0?"s":k===14?"e":"w";info()}
 function playW(j){stopW();const w=WF[j],id=V[j][0],f=document.createElement("iframe");f.src=`https://www.youtube.com/embed/${id}?autoplay=1&controls=0&loop=1&playlist=${id}&playsinline=1&rel=0&enablejsapi=1&iv_load_policy=3&fs=0&disablekb=1`;f.allow="autoplay;encrypted-media";f.title="Work "+(j+1);w.querySelector(".wfi").appendChild(f);setTimeout(()=>f.classList.add("on"),1100);w.classList.add("pl");ps="playing"}
 function goBeat(k){const y=cl(wk.getBoundingClientRect().top+scrollY+(k/14)*(wk.offsetHeight-innerHeight),0,mxs());fine?(tgt=y):scrollTo({top:y,behavior:"smooth"})}
-wall.addEventListener("click",e=>{const w=e.target.closest(".wf");if(!w)return;const j=+w.dataset.j;if(bi-1!==j){goBeat(j+1);return}if(ps==="idle")return playW(j);const f=w.querySelector("iframe");if(!f)return;const pa=ps==="playing";f.contentWindow.postMessage(JSON.stringify({event:"command",func:pa?"pauseVideo":"playVideo",args:[]}),"*");ps=pa?"paused":"playing";w.classList.toggle("pl",!pa)});
+wall.addEventListener("click",e=>{const w=e.target.closest(".wf");if(!w)return;const j=+w.dataset.j;if(bi-1!==j){goBeat(j+1);return}if(j===CSI){openCS();return}if(ps==="idle")return playW(j);const f=w.querySelector("iframe");if(!f)return;const pa=ps==="playing";f.contentWindow.postMessage(JSON.stringify({event:"command",func:pa?"pauseVideo":"playVideo",args:[]}),"*");ps=pa?"paused":"playing";w.classList.toggle("pl",!pa)});
 tlb.addEventListener("click",e=>{const b=e.target.closest("button");if(b)goBeat(+b.dataset.j+1)});
 $("#wcta").addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const os=$$("#brief .op[data-k=type] .opt");os.forEach(o=>o.classList.remove("on"));os[0].classList.add("on");S.type=os[0].textContent;$("#nt").value=(R.lang==="ar"?"مرجع: ":"Reference: ")+"https://youtube.com/shorts/"+V[Math.min(Math.max(0,bi-1),WN-1)][0];msg();const y=cl($("#brief").getBoundingClientRect().top+scrollY-120,0,mxs());fine?(tgt=y):scrollTo({top:y,behavior:"smooth"})});
 const LMF="precision highp float;uniform vec2 r;uniform float t;void main(){vec2 p=gl_FragCoord.xy/r.y*2.4;float v=0.;vec2 q=p;for(int i=0;i<4;i++){float fi=float(i);q+=vec2(sin(q.y*1.6+t*.7+fi*1.7),cos(q.x*1.4-t*.6+fi*2.3))*.55;v+=sin(q.x*2.2+q.y*1.7+t*.5+fi);}float m=.5+.5*sin(v*1.7);vec3 c=mix(vec3(.16,.17,.2),vec3(.82,.85,.92),m);c+=vec3(.9,.95,1.)*pow(max(sin(v*3.1+t),0.),14.)*.7;c+=.14*vec3(.4*sin(v*2.),.5*sin(v*2.+2.),.9*sin(v*2.+4.));gl_FragColor=vec4(clamp(c,0.,1.),1.);}";
