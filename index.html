@@ -1325,7 +1325,7 @@ requestAnimationFrame(f)})(0);
   /* ---------- live driver: pointer on desktop, drift + touch on phones ---------- */
   var t0 = performance.now();
   var nx = 0, ny = 0, tx = 0, ty = 0;
-  var hasPointer = false, lastTouch = -1e9, visible = true;
+  var hasPointer = false, lastTouch = -1e9, visible = true, calmDone = false;
   var coarse = !!(window.matchMedia && matchMedia('(hover: none), (pointer: coarse)').matches);
   var calm = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
@@ -1360,10 +1360,9 @@ requestAnimationFrame(f)})(0);
   }
 
   function loop(now) {
-    var t = (now - t0) / 1000;
-    if (calm) { if (!last.done) { last = { t: 0, nx: 0, ny: 0 }; paint(); last.done = true; } return; }
+    var t = Math.max(0, (now - t0) / 1000);
+    if (calm) { if (!calmDone) { last = { t: 0, nx: 0, ny: 0 }; paint(); calmDone = true; } return; }
     if (coarse && (!hasPointer || performance.now() - lastTouch > 1800)) {
-      // slow autonomous drift so the section is never dead on a phone
       tx = 0.52 * Math.sin(t * 0.33);
       ty = 0.26 * Math.sin(t * 0.25 + 1.1);
     }
